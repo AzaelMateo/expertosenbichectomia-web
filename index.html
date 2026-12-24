@@ -81,6 +81,31 @@
   #sim-cta p{margin-bottom:12px;font-weight:600}
   .sim-aviso{font-size:12.5px;color:var(--gris);margin-top:18px;line-height:1.5}
   @media(max-width:560px){.sim-fotos{grid-template-columns:1fr}}
+  /* Carrusel del procedimiento */
+  .carrusel{position:relative;max-width:540px;margin:0 auto}
+  .car-pista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:24px;scrollbar-width:none;box-shadow:0 18px 40px rgba(0,72,173,.14)}
+  .car-pista::-webkit-scrollbar{display:none}
+  .car-slide{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/5;margin:0;position:relative;overflow:hidden;container-type:inline-size}
+  .car-slide>img{width:100%;height:100%;object-fit:cover;display:block}
+  .car-flecha{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--vino);font-size:28px;line-height:1;box-shadow:0 4px 14px rgba(14,34,64,.18);display:flex;align-items:center;justify-content:center}
+  .car-flecha.prev{left:-14px}.car-flecha.next{right:-14px}
+  .car-flecha[disabled]{opacity:.35;cursor:default}
+  .car-puntos{display:flex;gap:8px;justify-content:center;margin-top:16px}
+  .car-puntos button{width:10px;height:10px;border-radius:50%;background:var(--linea);padding:0}
+  .car-puntos button[aria-selected="true"]{background:var(--vino);width:26px;border-radius:6px}
+  .car-cta{background:radial-gradient(120% 80% at 80% 20%,#fff 0%,#E3EFFD 45%,#BFD9F7 100%)}
+  .cta-sello{z-index:3;position:absolute;top:5cqw;right:0;background:#fff;border-radius:6cqw 0 0 6cqw;padding:2.6cqw 5cqw 2.6cqw 6cqw;display:flex;flex-direction:column;align-items:flex-end;line-height:1.05;box-shadow:0 2cqw 6cqw rgba(0,72,173,.12)}
+  .cta-sello .s1{color:var(--vino);font-weight:800;font-size:5.4cqw}
+  .cta-sello .chk{display:inline-flex;align-items:center;justify-content:center;width:5cqw;height:5cqw;border-radius:50%;background:var(--vino);color:#fff;font-style:normal;font-size:3.2cqw;margin-right:1.4cqw;vertical-align:.3cqw}
+  .cta-sello .s2{color:var(--teal);font-weight:800;font-size:4.6cqw}
+  .cta-sello .s3{color:var(--tinta);font-weight:700;font-size:2.4cqw;margin-top:.6cqw}
+  .cta-texto{position:absolute;top:32cqw;left:7cqw;width:52cqw;text-align:left;z-index:2}
+  .cta-texto .t1{color:var(--tinta);font-size:8cqw;font-weight:500;line-height:1}
+  .cta-texto .t2{color:var(--teal);font-size:10cqw;font-weight:800;line-height:1.05;margin-bottom:3cqw}
+  .cta-texto .t3{color:var(--tinta);font-size:3.7cqw;line-height:1.4;margin-bottom:7cqw;max-width:44cqw;border-left:.8cqw solid var(--teal);padding-left:3cqw}
+  .cta-btn{font-size:4.4cqw;padding:3.4cqw 6cqw;border-radius:99px;box-shadow:0 2cqw 5cqw rgba(0,72,173,.3)}
+  .car-slide>img.cta-doc{object-fit:contain;position:absolute;right:-7cqw;bottom:0;height:72%;width:auto;z-index:1;filter:drop-shadow(0 3cqw 6cqw rgba(0,53,128,.18))}
+  @media (max-width:600px){.car-flecha{top:auto;bottom:-6px;transform:none;width:38px;height:38px;font-size:24px}.car-flecha.prev{left:0}.car-flecha.next{right:0}.car-puntos{min-height:38px;align-items:center;margin-top:10px}}
 </style>
 </head>
 <body>
@@ -110,10 +135,24 @@
   <section>
     <div class="wrap">
       <h2>El procedimiento</h2>
-      <div class="rejilla">
-        <div class="tarjeta"><h3>¿Qué es?</h3><p>La bichectomía retira las bolsas de Bichat para definir el contorno del rostro y estilizar las mejillas.</p></div>
-        <div class="tarjeta"><h3>Recuperación</h3><p>Retomas tus actividades de forma inmediata, sin mentonera ni reposo absoluto.</p></div>
-        <div class="tarjeta"><h3>Valoración previa</h3><p>Antes de agendar revisamos edad y estado de salud para confirmar que el procedimiento es adecuado para ti.</p></div>
+      <div class="carrusel" aria-roledescription="carrusel" aria-label="Perfilamiento mandibular con LipoMax INFINI">
+        <div class="car-pista" tabindex="0">
+          <figure class="car-slide"><img src="lipomax-1.webp" width="720" height="900" loading="lazy" alt="¿Buscas más definición en la mandíbula? Perfilamiento mandibular con LipoMax INFINI, con el Dr. Emmanuel Avalos."></figure>
+          <figure class="car-slide"><img src="lipomax-2.webp" width="720" height="900" loading="lazy" alt="Inyecciones en puntos estratégicos bajo el mentón que destruyen las células grasas. Resultados graduales y naturales. Se recomiendan de 3 a 5 tratamientos con intervalos de 21 a 28 días."></figure>
+          <figure class="car-slide car-cta">
+            <div class="cta-sello"><span class="s1"><i class="chk">✓</i>EXPERTO en</span><span class="s2">BICHECTOMÍA</span><span class="s3">Dr. Emmanuel Avalos</span></div>
+            <div class="cta-texto">
+              <p class="t1">Agenda tu</p>
+              <p class="t2">valoración</p>
+              <p class="t3">Atención en Ciudad de México, Nezahualcóyotl y giras por el país.</p>
+              <a class="btn cta-btn" href="https://wa.me/525547831504?text=Hola%2C%20vi%20el%20perfilamiento%20mandibular%20en%20la%20p%C3%A1gina%20y%20quiero%20agendar%20una%20valoraci%C3%B3n.">Agendar ahora</a>
+            </div>
+            <img class="cta-doc" src="doctor-recorte.webp" width="485" height="779" loading="lazy" alt="Dr. Emmanuel Avalos">
+          </figure>
+        </div>
+        <button class="car-flecha prev" type="button" aria-label="Anterior">‹</button>
+        <button class="car-flecha next" type="button" aria-label="Siguiente">›</button>
+        <div class="car-puntos" role="tablist"></div>
       </div>
     </div>
   </section>
@@ -180,6 +219,19 @@
     <p class="sim-aviso"><strong>Importante:</strong> esta es una simulación ilustrativa generada automáticamente; no es un diagnóstico ni garantiza un resultado. El resultado real depende de tu anatomía y de la valoración médica. <strong>Tus fotos se procesan solo en tu dispositivo:</strong> no se envían ni se guardan en ningún servidor.</p>
   </div>
 </dialog>
+<script>
+(function(){document.querySelectorAll('.carrusel').forEach(function(c){
+  var p=c.querySelector('.car-pista'),sl=[].slice.call(p.children),dots=c.querySelector('.car-puntos'),
+      prev=c.querySelector('.prev'),next=c.querySelector('.next'),i=0;
+  sl.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','Imagen '+(k+1));b.onclick=function(){ir(k)};dots.appendChild(b)});
+  function ir(k){k=Math.max(0,Math.min(sl.length-1,k));p.scrollTo({left:k*p.clientWidth,behavior:'smooth'})}
+  function act(){i=Math.round(p.scrollLeft/p.clientWidth);[].forEach.call(dots.children,function(d,k){d.setAttribute('aria-selected',k===i)});prev.disabled=i===0;next.disabled=i===sl.length-1}
+  prev.onclick=function(){ir(i-1)};next.onclick=function(){ir(i+1)};
+  p.addEventListener('scroll',function(){window.requestAnimationFrame(act)},{passive:true});
+  p.addEventListener('keydown',function(e){if(e.key==='ArrowRight')ir(i+1);if(e.key==='ArrowLeft')ir(i-1)});
+  window.addEventListener('resize',act);act();
+})})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh@0.4.1633559619/face_mesh.js" crossorigin="anonymous"></script>
 <script src="simulador.js"></script>
 </body>
