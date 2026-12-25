@@ -66,6 +66,7 @@
   .carrusel.ancho .car-puntos{position:absolute;left:0;right:0;bottom:12px;margin:0}
   .carrusel.ancho .car-slide picture{display:block;width:100%;height:100%}.carrusel.ancho .car-slide picture>img{width:100%;height:100%;object-fit:contain;display:block}
 @media (max-aspect-ratio:1/1){.carrusel.ancho .car-slide{aspect-ratio:1122/1402}.carrusel.ancho .car-puntos{position:static;margin:12px 0 0}}
+.banner-pasos picture{display:block;width:100%}
 .contacto.panel{min-height:calc(100svh - 90px)}
   @media (max-width:600px){.carrusel.ancho .car-flecha{top:50%;bottom:auto;transform:translateY(-50%);width:34px;height:34px;font-size:22px}.carrusel.ancho .car-puntos{bottom:6px}}
   footer{padding:32px 0;border-top:1px solid var(--linea);font-size:14px;color:var(--gris);background:#fff}
@@ -176,7 +177,7 @@ window.addEventListener('pageshow',function(e){if(e.persisted)top()})})();
 
   <section id="como-agendar" class="banner-pasos panel panel-img">
     <h2 class="sr">Cómo agendar</h2>
-    <img src="pasos.webp" width="1672" height="941" loading="lazy" alt="Tu proceso en 6 pasos. 1: me escribes por WhatsApp, sin formularios, te atiendo directo. 2: foto o videollamada, tu valoración gratis y honesta, te digo si eres candidato o candidata. 3: resolvemos todas tus dudas, ¿duele?, ¿por qué no suturo? Pregunta sin pena y sin compromiso. 4: apartas tu fecha. 5: procedimiento en 7 minutos o menos, sin sutura y con anestesia local; la rapidez no es prisa, es experiencia. 6: a casa el mismo día, sin hospitalización ni semanas de reposo.">
+    <picture><source media="(max-aspect-ratio: 1/1)" srcset="pasos-v.webp" width="941" height="1672"><img src="pasos.webp" width="1672" height="941" loading="lazy" alt="Tu proceso en 6 pasos. 1: me escribes por WhatsApp, sin formularios, te atiendo directo. 2: foto o videollamada, tu valoración gratis y honesta, te digo si eres candidato o candidata. 3: resolvemos todas tus dudas, ¿duele?, ¿por qué no suturo? Pregunta sin pena y sin compromiso. 4: apartas tu fecha. 5: procedimiento en 7 minutos o menos, sin sutura y con anestesia local; la rapidez no es prisa, es experiencia. 6: a casa el mismo día, sin hospitalización ni semanas de reposo."></picture>
   </section>
 
   <section class="panel">
