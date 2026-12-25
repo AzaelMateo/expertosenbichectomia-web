@@ -37,6 +37,9 @@
   .hero p{font-size:19px;color:var(--gris);max-width:640px;margin-bottom:30px}
   .hero .acciones{display:flex;gap:14px;flex-wrap:wrap}
   section{padding:56px 0;border-top:1px solid var(--linea)}
+  .banner-pasos{padding:0}
+  .banner-pasos img{display:block;width:100%;height:auto}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   h2{font-size:28px;margin-bottom:22px;color:var(--vino);font-weight:800}
   .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
   .tarjeta{background:#fff;border:1px solid var(--linea);border-radius:20px;padding:24px}
@@ -157,21 +160,9 @@
     </div>
   </section>
 
-  <section id="como-agendar">
-    <div class="wrap">
-      <h2>Cómo agendar</h2>
-      <div class="carrusel" aria-roledescription="carrusel" aria-label="Cómo agendar en 6 pasos">
-        <div class="car-pista" tabindex="0">
-          <figure class="car-slide"><img src="agendar-1.webp" width="640" height="800" loading="lazy" alt="De tu primer mensaje a tu nuevo rostro: son solo 6 pasos y el primero toma 1 minuto."></figure>
-          <figure class="car-slide"><img src="agendar-2.webp" width="640" height="800" loading="lazy" alt="Pasos 1 y 2: me escribes por WhatsApp, sin formularios, te atiendo directo. Foto o videollamada: tu valoración gratis y honesta, te digo si eres candidato o candidata."></figure>
-          <figure class="car-slide"><img src="agendar-3.webp" width="640" height="800" loading="lazy" alt="Pasos 3 y 4: resolvemos todas tus dudas, ¿duele?, ¿por qué no suturo? Pregunta sin pena y sin compromiso. Apartas tu fecha."></figure>
-          <figure class="car-slide"><img src="agendar-4.webp" width="640" height="800" loading="lazy" alt="Pasos 5 y 6: procedimiento en 7 minutos o menos, sin sutura y con anestesia local. A casa el mismo día, sin hospitalización ni semanas de reposo."></figure>
-        </div>
-        <button class="car-flecha prev" type="button" aria-label="Anterior">‹</button>
-        <button class="car-flecha next" type="button" aria-label="Siguiente">›</button>
-        <div class="car-puntos" role="tablist"></div>
-      </div>
-    </div>
+  <section id="como-agendar" class="banner-pasos">
+    <h2 class="sr">Cómo agendar</h2>
+    <img src="pasos.webp" width="1672" height="941" loading="lazy" alt="Tu proceso en 6 pasos. 1: me escribes por WhatsApp, sin formularios, te atiendo directo. 2: foto o videollamada, tu valoración gratis y honesta, te digo si eres candidato o candidata. 3: resolvemos todas tus dudas, ¿duele?, ¿por qué no suturo? Pregunta sin pena y sin compromiso. 4: apartas tu fecha. 5: procedimiento en 7 minutos o menos, sin sutura y con anestesia local; la rapidez no es prisa, es experiencia. 6: a casa el mismo día, sin hospitalización ni semanas de reposo.">
   </section>
 
   <section>
