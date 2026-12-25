@@ -127,6 +127,45 @@
   @media(max-width:980px){.ps-in{grid-template-columns:1fr;gap:18px;padding:0 24px}.ps-vis{order:-1;height:300px}.carrusel.proc-car .car-slide.ps{padding:24px 0 70px;align-items:flex-start}
     .ps .lead{font-size:16px}.ps-nota{bottom:-22px}.ps-vis{margin-bottom:26px}.v3 .mujer{margin-left:22%}.v3 .circ{width:38%;left:0;bottom:0}.carrusel.proc-car .car-flecha{top:auto;bottom:14px;transform:none;width:38px;height:38px;font-size:24px}.carrusel.proc-car .car-flecha.prev{left:8px}.carrusel.proc-car .car-flecha.next{right:8px}}
   @media(max-width:600px){.ps-chips.fila{grid-template-columns:1fr}.ps-chips.fila li{flex-direction:row;text-align:left}.ps-vis{height:260px}.ab figcaption{font-size:13px;padding:4px 12px}}
+  .tst{position:relative;overflow:hidden;padding:48px 0 40px;background:radial-gradient(ellipse 55% 65% at 20% 60%,#D8EAFC 0%,rgba(216,234,252,0) 70%),linear-gradient(100deg,#F4F8FE 0%,#ECF3FC 45%,#E4F0FC 100%)}
+  .tst .wrap{position:relative;z-index:1;max-width:1200px}
+  .tst .sub{font-size:14px;letter-spacing:5px;text-transform:uppercase;color:var(--teal);font-weight:500;margin-bottom:12px}
+  .tst .linea-acento{width:110px;height:4px;background:var(--teal);border-radius:2px;margin-bottom:16px}
+  .tst h2{font-size:clamp(28px,3.8vw,44px);line-height:1.1;margin-bottom:0}
+  .tst h2 span{color:var(--teal)}
+  .tst-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:26px}
+  .tst-resumen{max-width:360px;color:var(--gris);font-size:15px;line-height:1.5}
+  .tst-est{color:#F5B301;letter-spacing:2px;font-size:14px}
+  .tst-est.grande{display:block;font-size:22px;margin-bottom:4px}
+  .tst-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center}
+  .carrusel.casos{max-width:none;margin:0}
+  .carrusel.casos .car-pista{border-radius:24px;box-shadow:0 18px 40px rgba(0,53,128,.18);background:linear-gradient(160deg,#16305F,#0E2240)}
+  .carrusel.casos .car-slide{aspect-ratio:4/3;max-height:58svh;display:flex;align-items:center;justify-content:center}
+  .carrusel.casos .car-slide>img{width:100%;height:100%;object-fit:contain}
+  .caso .et{position:absolute;top:14px;background:rgba(255,255,255,.92);color:var(--vino);font-weight:800;font-size:13px;padding:4px 14px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+  .caso .et.a{left:14px}.caso .et.d{right:14px}
+  .caso figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;text-align:center;color:#fff;font-size:13px;background:linear-gradient(transparent,rgba(8,20,45,.75))}
+  .tst-muro{display:grid;grid-template-columns:1fr 1fr;gap:16px;height:min(58svh,520px);overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+  .tst-track{display:flex;flex-direction:column;animation:tst-sube 46s linear infinite}
+  .tst-dup{display:contents}
+  .tst-col.c2 .tst-track{animation-duration:54s;animation-direction:reverse}
+  .tst-muro:hover .tst-track,.tst-muro:focus-within .tst-track{animation-play-state:paused}
+  @keyframes tst-sube{to{transform:translateY(-50%)}}
+  .tst-card{margin:0 0 16px;background:rgba(255,255,255,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(214,230,248,.95);border-radius:18px;padding:16px 18px;box-shadow:0 6px 18px rgba(14,34,64,.06)}
+  .tst-card p{font-size:14.5px;line-height:1.5;color:var(--tinta);margin:6px 0 12px}
+  .tst-card footer{display:flex;gap:10px;align-items:center;padding:0;border:0;background:none;font-size:inherit}
+  .tst-av{flex:none;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--vino));color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .tst-card strong{display:block;color:var(--vino);font-size:14px;line-height:1.2}
+  .tst-card small{color:var(--gris);font-size:12px}
+  .tst-nota{font-size:12.5px;color:var(--gris);margin-top:18px;text-align:center}
+  @media(prefers-reduced-motion:reduce){.tst-track{animation:none}.tst-muro{overflow:auto}.tst-dup{display:none}}
+  @media(max-width:900px){.tst{padding:32px 0}.tst-cab{flex-direction:column;align-items:flex-start;gap:12px}.tst-grid{grid-template-columns:1fr;gap:24px}
+    .tst-muro{display:block;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+    .tst-col+.tst-col{margin-top:14px}
+    .tst-muro .tst-track{flex-direction:row;width:max-content;animation-name:tst-lado;animation-duration:70s}
+    .tst-muro .tst-card{width:270px;margin:0 14px 0 0;flex:none}
+    .carrusel.casos .car-slide{max-height:none}}
+  @keyframes tst-lado{to{transform:translateX(-50%)}}
   .contacto.panel{min-height:calc(100svh - 90px)}
   @media (max-width:600px){.carrusel.ancho .car-flecha{top:50%;bottom:auto;transform:translateY(-50%);width:34px;height:34px;font-size:22px}.carrusel.ancho .car-puntos{bottom:6px}}
   footer{padding:32px 0;border-top:1px solid var(--linea);font-size:14px;color:var(--gris);background:#fff}
@@ -309,14 +348,39 @@ window.addEventListener('pageshow',function(e){if(e.persisted)top()})})();
     </div>
   </section>
 
-  <section class="panel">
+<section id="testimonios" class="panel tst">
+    <svg class="onda" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 180C300 300 520 80 840 170S1260 330 1480 220"/><path d="M-40 760C280 660 560 860 860 740S1240 580 1480 650"/></svg>
     <div class="wrap">
-      <h2>Dónde atendemos</h2>
-      <div class="rejilla">
-        <div class="tarjeta sede"><h3>Nezahualcóyotl, Estado de México</h3><p>Av. Chimalhuacán 613, esq. Calle Adiós, Col. Esperanza, C.P. 57800<br><a href="https://maps.app.goo.gl/qXceFE3nZWm9bSat7">Ver en Google Maps</a></p></div>
-        <div class="tarjeta sede"><h3>Ciudad de México</h3><p>Atención permanente. La dirección exacta se comparte al confirmar tu cita.</p></div>
-        <div class="tarjeta sede"><h3>Giras por el país</h3><p>Visitamos otras ciudades por temporada. Pregúntanos por WhatsApp las próximas fechas en la tuya.</p></div>
+      <div class="tst-cab">
+        <div>
+          <p class="sub">Testimonios</p><div class="linea-acento"></div>
+          <h2>Más <span>sonrisas</span>, pacientes reales</h2>
+        </div>
+        <p class="tst-resumen"><span class="tst-est grande" aria-hidden="true">★★★★★</span>Lo que dicen quienes ya se hicieron su bichectomía con el Dr. Emmanuel Avalos.</p>
       </div>
+      <div class="tst-grid">
+        <div class="carrusel casos" aria-roledescription="carrusel" aria-label="Casos de antes y después">
+          <div class="car-pista" tabindex="0">
+          <figure class="car-slide caso"><img src="caso-1.webp" width="340" height="352" loading="lazy" alt="Antes y después de bichectomía, caso 1: vista frontal"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Vista frontal</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-2.webp" width="478" height="332" loading="lazy" alt="Antes y después de bichectomía, caso 2: perfil"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Perfil</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-3.webp" width="466" height="312" loading="lazy" alt="Antes y después de bichectomía, caso 3: tres cuartos"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Tres cuartos</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-4.webp" width="306" height="340" loading="lazy" alt="Antes y después de bichectomía, caso 4: perfil"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Perfil</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-5.webp" width="280" height="354" loading="lazy" alt="Antes y después de bichectomía, caso 5: tres cuartos"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Tres cuartos</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-6.webp" width="316" height="328" loading="lazy" alt="Antes y después de bichectomía, caso 6: perfil"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Perfil</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-7.webp" width="564" height="560" loading="lazy" alt="Antes y después de bichectomía, caso 7: foto enviada por la paciente"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Foto enviada por la paciente</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-8.webp" width="559" height="560" loading="lazy" alt="Antes y después de bichectomía, caso 8: foto enviada por la paciente"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Foto enviada por la paciente</figcaption></figure>
+          <figure class="car-slide caso"><img src="caso-9.webp" width="586" height="560" loading="lazy" alt="Antes y después de bichectomía, caso 9: foto enviada por el paciente"><span class="et a">Antes</span><span class="et d">Después</span><figcaption>Foto enviada por el paciente</figcaption></figure>
+          </div>
+          <button class="car-flecha prev" type="button" aria-label="Anterior">‹</button>
+          <button class="car-flecha next" type="button" aria-label="Siguiente">›</button>
+          <div class="car-puntos" role="tablist"></div>
+        </div>
+        <div class="tst-muro" aria-label="Comentarios de pacientes">
+          <div class="tst-col c1"><div class="tst-track"><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>La recuperación fue sin nada de dolor y actualmente no tengo ninguna molestia para masticar o hacer otros movimientos.</p><footer><span class="tst-av">LH</span><span><strong>Leiker Hernandez</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>La verdad estoy feliz y agradecida, no te he dejado de recomendar, porque no sólo me gustó el resultado: la recuperación fue excelente.</p><footer><span class="tst-av">✓</span><span><strong>Paciente del Dr. Avalos</strong><small>Comentario en WhatsApp</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Lo recomiendo al 💯. Para mí, el mejor de lo mejor; mi recuperación excelente, estoy muy feliz por el proceso.</p><footer><span class="tst-av">LS</span><span><strong>Lazmorm Sinai Mar</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Muy recomendable y sin dolor.</p><footer><span class="tst-av">AM</span><span><strong>Araceli Mendez Cebrero</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Aún falta por desinflamar, pero me está gustando.</p><footer><span class="tst-av">✓</span><span><strong>Paciente del Dr. Avalos</strong><small>Comentario en WhatsApp</small></span></footer></blockquote><div class="tst-dup" aria-hidden="true"><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>La recuperación fue sin nada de dolor y actualmente no tengo ninguna molestia para masticar o hacer otros movimientos.</p><footer><span class="tst-av">LH</span><span><strong>Leiker Hernandez</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>La verdad estoy feliz y agradecida, no te he dejado de recomendar, porque no sólo me gustó el resultado: la recuperación fue excelente.</p><footer><span class="tst-av">✓</span><span><strong>Paciente del Dr. Avalos</strong><small>Comentario en WhatsApp</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Lo recomiendo al 💯. Para mí, el mejor de lo mejor; mi recuperación excelente, estoy muy feliz por el proceso.</p><footer><span class="tst-av">LS</span><span><strong>Lazmorm Sinai Mar</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Muy recomendable y sin dolor.</p><footer><span class="tst-av">AM</span><span><strong>Araceli Mendez Cebrero</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Aún falta por desinflamar, pero me está gustando.</p><footer><span class="tst-av">✓</span><span><strong>Paciente del Dr. Avalos</strong><small>Comentario en WhatsApp</small></span></footer></blockquote></div></div></div>
+          <div class="tst-col c2"><div class="tst-track"><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Muy bueno el doctor, realmente logré tener más confianza en mí, y más por la papada que desapareció. El proceso súper rápido; estoy feliz con mi resultado 😍</p><footer><span class="tst-av">LS</span><span><strong>Liz Sánchez</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Excelente doctor, lo recomiendo ampliamente… cero dolor.</p><footer><span class="tst-av">HR</span><span><strong>Hany Robledo</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>¡Hola, Dr.! Le envío mi antes y después de la bichectomía, estoy muy feliz con los cambios. ¡Gracias!</p><footer><span class="tst-av">✓</span><span><strong>Paciente del Dr. Avalos</strong><small>Comentario en WhatsApp</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Ya me hice el procedimiento con ellos en diciembre y la verdad los recomiendo 👌</p><footer><span class="tst-av">LH</span><span><strong>Leiker Hernandez</strong><small>Comentario en Facebook</small></span></footer></blockquote><div class="tst-dup" aria-hidden="true"><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Muy bueno el doctor, realmente logré tener más confianza en mí, y más por la papada que desapareció. El proceso súper rápido; estoy feliz con mi resultado 😍</p><footer><span class="tst-av">LS</span><span><strong>Liz Sánchez</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Excelente doctor, lo recomiendo ampliamente… cero dolor.</p><footer><span class="tst-av">HR</span><span><strong>Hany Robledo</strong><small>Comentario en Facebook</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>¡Hola, Dr.! Le envío mi antes y después de la bichectomía, estoy muy feliz con los cambios. ¡Gracias!</p><footer><span class="tst-av">✓</span><span><strong>Paciente del Dr. Avalos</strong><small>Comentario en WhatsApp</small></span></footer></blockquote><blockquote class="tst-card"><div class="tst-est" aria-label="5 estrellas">★★★★★</div><p>Ya me hice el procedimiento con ellos en diciembre y la verdad los recomiendo 👌</p><footer><span class="tst-av">LH</span><span><strong>Leiker Hernandez</strong><small>Comentario en Facebook</small></span></footer></blockquote></div></div></div>
+        </div>
+      </div>
+      <p class="tst-nota">Resultados reales de pacientes; cada caso es distinto y depende de una valoración individual.</p>
     </div>
   </section>
 
