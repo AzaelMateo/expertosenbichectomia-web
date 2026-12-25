@@ -64,7 +64,9 @@
   .carrusel.ancho .car-slide>img{object-fit:contain}
   .carrusel.ancho .car-flecha.prev{left:14px}.carrusel.ancho .car-flecha.next{right:14px}
   .carrusel.ancho .car-puntos{position:absolute;left:0;right:0;bottom:12px;margin:0}
-  .contacto.panel{min-height:calc(100svh - 90px)}
+  .carrusel.ancho .car-slide picture{display:block;width:100%;height:100%}.carrusel.ancho .car-slide picture>img{width:100%;height:100%;object-fit:contain;display:block}
+@media (max-aspect-ratio:1/1){.carrusel.ancho .car-slide{aspect-ratio:1122/1402}.carrusel.ancho .car-puntos{position:static;margin:12px 0 0}}
+.contacto.panel{min-height:calc(100svh - 90px)}
   @media (max-width:600px){.carrusel.ancho .car-flecha{top:50%;bottom:auto;transform:translateY(-50%);width:34px;height:34px;font-size:22px}.carrusel.ancho .car-puntos{bottom:6px}}
   footer{padding:32px 0;border-top:1px solid var(--linea);font-size:14px;color:var(--gris);background:#fff}
   footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
@@ -127,6 +129,12 @@
   .car-slide>img.cta-doc{object-fit:contain;position:absolute;right:-7cqw;bottom:0;height:72%;width:auto;z-index:1;filter:drop-shadow(0 3cqw 6cqw rgba(0,53,128,.18))}
   @media (max-width:600px){.car-flecha{top:auto;bottom:-6px;transform:none;width:38px;height:38px;font-size:24px}.car-flecha.prev{left:0}.car-flecha.next{right:0}.car-puntos{min-height:38px;align-items:center;margin-top:10px}}
 </style>
+<script>
+(function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+function top(){if(location.hash){history.replaceState(null,'',location.pathname+location.search)}window.scrollTo(0,0)}
+top();document.addEventListener('DOMContentLoaded',top);window.addEventListener('load',function(){top();setTimeout(top,300)});
+window.addEventListener('pageshow',function(e){if(e.persisted)top()})})();
+</script>
 </head>
 <body>
 <header>
@@ -156,9 +164,9 @@
     <h2 class="sr">El procedimiento</h2>
     <div class="carrusel ancho" aria-roledescription="carrusel" aria-label="El procedimiento">
       <div class="car-pista" tabindex="0">
-          <figure class="car-slide"><img src="proc-1.webp" width="1672" height="941" alt="¿Buscas más definición en la mandíbula? Perfilamiento mandibular con LipoMax INFINI: inyecciones en puntos estratégicos bajo el mentón que destruyen las células grasas. Para quien tiene grasa localizada bajo el mentón y busca definir su papada sin cirugía. Resultados graduales y naturales; se recomiendan de 3 a 5 tratamientos con intervalos de 21 a 28 días."></figure>
-          <figure class="car-slide"><img src="proc-2.webp" width="1672" height="941" loading="lazy" alt="¿Cómo realizamos la reducción de papada? Se aplica LipoMAX, una solución inyectable que actúa sobre la grasa localizada bajo el mentón; las células grasas se rompen y el hígado las elimina de forma natural. Resultados: menor volumen de grasa submentoniana, un contorno facial más definido y resultados progresivos según cada paciente."></figure>
-          <figure class="car-slide"><img src="proc-3.webp" width="1672" height="941" loading="lazy" alt="¿Dónde se realiza la incisión en una bichectomía con mínima invasión? Una pequeña incisión en la parte interna de la mejilla, sin cortes visibles en el rostro. No hay cicatriz visible: la incisión queda oculta dentro de la boca y con el tiempo desaparece. Menor agresión al tejido, rostro más armónico, resultados naturales y procedimiento seguro."></figure>
+          <figure class="car-slide"><picture><source media="(max-aspect-ratio: 1/1)" srcset="proc-1-v.webp" width="1122" height="1402"><img src="proc-1.webp" width="1672" height="941" alt="¿Buscas más definición en la mandíbula? Perfilamiento mandibular con LipoMax INFINI: inyecciones en puntos estratégicos bajo el mentón que destruyen las células grasas. Para quien tiene grasa localizada bajo el mentón y busca definir su papada sin cirugía. Resultados graduales y naturales; se recomiendan de 3 a 5 tratamientos con intervalos de 21 a 28 días."></picture></figure>
+          <figure class="car-slide"><picture><source media="(max-aspect-ratio: 1/1)" srcset="proc-2-v.webp" width="1122" height="1402"><img src="proc-2.webp" width="1672" height="941" loading="lazy" alt="¿Cómo realizamos la reducción de papada? Se aplica LipoMAX, una solución inyectable que actúa sobre la grasa localizada bajo el mentón; las células grasas se rompen y el hígado las elimina de forma natural. Resultados: menor volumen de grasa submentoniana, un contorno facial más definido y resultados progresivos según cada paciente."></picture></figure>
+          <figure class="car-slide"><picture><source media="(max-aspect-ratio: 1/1)" srcset="proc-3-v.webp" width="1122" height="1402"><img src="proc-3.webp" width="1672" height="941" loading="lazy" alt="¿Dónde se realiza la incisión en una bichectomía con mínima invasión? Una pequeña incisión en la parte interna de la mejilla, sin cortes visibles en el rostro. No hay cicatriz visible: la incisión queda oculta dentro de la boca y con el tiempo desaparece. Menor agresión al tejido, rostro más armónico, resultados naturales y procedimiento seguro."></picture></figure>
       </div>
       <button class="car-flecha prev" type="button" aria-label="Anterior">‹</button>
       <button class="car-flecha next" type="button" aria-label="Siguiente">›</button>
